@@ -1,0 +1,9 @@
+# README
+
+## What is this directory?
+This directory contains files for the Singly Linked Lists project, as described below.
+
+| File | Description |
+| ---- | ----------- |
+| lists.h | Contains declarations of various functions for the project. |
+| 0-print\_list.c | Prints all elements of a `list_t`. |

@@ -17,10 +17,29 @@ list_t *add_node(list_t **head, const char *str)
 		return (NULL);
 
 	new->str = strdup(str);
-	new->len = strlen(str);
+	new->len = _strlen(str);
 	new->next = *head;
 
 	*head = new;
 	
 	return (new);
+}
+
+/**
+ * _strlen - Returns the length of a string
+ * @str: the string
+ * Return: the length of str
+ */
+size_t _strlen(const char *str)
+{
+	size_t i;
+
+	i = 0;
+	while(*str != '\0')
+	{
+		i++;
+		str++;
+	}
+
+	return (i);
 }

@@ -7,3 +7,4 @@ This directory contains files for the Singly Linked Lists project, as described 
 | ---- | ----------- |
 | lists.h | Contains declarations of various functions for the project. |
 | 0-print\_list.c | Prints all elements of a `list_t`. |
+| 1-list\_len.c | Returns the numberr of elements of a `list_t`. |

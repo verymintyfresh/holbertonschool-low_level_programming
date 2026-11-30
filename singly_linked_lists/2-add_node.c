@@ -21,7 +21,7 @@ list_t *add_node(list_t **head, const char *str)
 	new->next = *head;
 
 	*head = new;
-	
+
 	return (new);
 }
 
@@ -35,7 +35,7 @@ size_t _strlen(const char *str)
 	size_t i;
 
 	i = 0;
-	while(*str != '\0')
+	while (*str != '\0')
 	{
 		i++;
 		str++;

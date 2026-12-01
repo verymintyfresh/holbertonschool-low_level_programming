@@ -23,7 +23,6 @@ list_t *add_node_end(list_t **head, const char *str)
 
 	if (*head == NULL)
 	{
-		printf("Empty list, storing at %p -> %p\n", (void *)new, (void *)new->next);
 		*head = new;
 		return (*head);
 	}

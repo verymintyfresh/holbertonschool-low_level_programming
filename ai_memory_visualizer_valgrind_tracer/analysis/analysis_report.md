@@ -2,7 +2,7 @@
 
 Both Claude Sonnet and Qwen 3.5 were quite decent at analysing the code and given output. I could only find very small issues with the output from Qwen, which is a much smaller model that was run locally. 
 
-I ended up running analysis for all four of the programs, however in my own analysis we'll just look at `stack_example` and `heap_example`.
+I ended up running memory analysis for all four of the programs, however in my own analysis we'll just look specifically at `stack_example` and `heap_example`.
 
 ## Stack frames vs heap allocations 
 

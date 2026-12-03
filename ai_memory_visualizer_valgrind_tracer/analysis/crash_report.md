@@ -1,4 +1,5 @@
 # Crash Report: `crash_example`
+What follows is the AI's analysis.
 
 ## AI Analysis
 The faulting access is the write nums[0] = 42; in main.

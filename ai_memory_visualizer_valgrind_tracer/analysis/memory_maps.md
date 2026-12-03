@@ -1,4 +1,6 @@
-# Analysis of AI Memory Analysis
+# The AI Analysis
+
+Presented here for clarity, the entirety of the AI's output:
 
 ## `stack_example`
 

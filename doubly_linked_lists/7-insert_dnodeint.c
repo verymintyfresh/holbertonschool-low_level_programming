@@ -40,26 +40,33 @@ dlistint_t *definitely_add_node(dlistint_t **h,
 	dlistint_t *current;
 	unsigned int i;
 
-	i = 0;
+	if (idx == 0)
+	{
+		(*h)->prev = new_node;
+		new_node->next = *h;
+		*h = new_node;
+		return (new_node);
+	}
+
+	i = 1;
 	current = *h;
 	while (current->next != NULL)
 	{
 		if (idx == i)
 		{
-			(current->prev)->next = new_node;
-			new_node->prev = current->prev;
-			new_node->next = current;
-			current->prev = new_node;
+			new_node->prev = current;
+			new_node->next = current->next;
+			(current->next)->prev = new_node;
+			current->next = new_node;
 			return (new_node);
 		}
 		i++;
 		current = current->next;
 	}
-	if (idx == i)
+	if (idx == i) /* end of list */
 	{
-		new_node->next = current;
-		current->prev = new_node;
-		*h = new_node;
+		new_node->prev = current;
+		current->next = new_node;
 		return (new_node);
 	}
 

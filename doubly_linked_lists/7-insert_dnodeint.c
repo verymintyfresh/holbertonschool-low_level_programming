@@ -59,6 +59,7 @@ dlistint_t *definitely_add_node(dlistint_t **h,
 	{
 		new_node->next = current;
 		current->prev = new_node;
+		*h = new_node;
 		return (new_node);
 	}
 

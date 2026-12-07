@@ -12,3 +12,4 @@ This directory contains files for the Hash Tables project, as described below.
 | 3-hash\_table\_set.c | Stores a key/value pair in a hash table. |
 | 4-hash\_table\_get.c | Retrieves a value from a given key. |
 | 5-hash\_table\_print.c | Prints a hash table. |
+| 6-hash\_table\_delete.c | Deletes a hash table. |

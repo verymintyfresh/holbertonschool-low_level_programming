@@ -28,10 +28,8 @@ int hash_table_set(hash_table_t *ht, const char *key, const char *value)
 
 	index = key_index((unsigned char *)key, ht->size);
 
-	/*
-	 * if (ht->array[index])
-	 *	new_kv->next = ht->array[index];
-	 */
+	if (ht->array[index])
+		new_kv->next = ht->array[index];
 
 	ht->array[index] = new_kv;
 	return (1);

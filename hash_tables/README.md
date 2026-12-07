@@ -8,3 +8,4 @@ This directory contains files for the Hash Tables project, as described below.
 | hash\_tables.h | Contains declarations of various functions for the project. |
 | 0-hash\_table\_create.c | Creates a new hash table. |
 | 1-djb2.c | Calculates the djb2 hash of a string. |
+| 2-key\_index.c | Calculates the index in a hash table of a given key. |

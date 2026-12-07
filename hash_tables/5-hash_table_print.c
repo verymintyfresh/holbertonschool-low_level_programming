@@ -37,7 +37,7 @@ void print_helper(const hash_table_t *ht)
 	printed = 0;
 	while (i < ht->size)
 	{
-		j = i + 1;
+		j = i;
 		current = ht->array[i];
 		while (current && current->next)
 		{

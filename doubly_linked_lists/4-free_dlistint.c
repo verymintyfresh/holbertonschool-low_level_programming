@@ -12,7 +12,7 @@ void free_dlistint(dlistint_t *head)
 
 	if (!head)
 		return;
-	
+
 	current = head;
 	while (current->next)
 	{

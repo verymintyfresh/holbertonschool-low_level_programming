@@ -50,7 +50,7 @@ void print_helper(const hash_table_t *ht)
 			printed = 1;
 			printf("'%s': '%s'", current->key, current->value);
 		}
-		while (j + 1 < ht->size)
+		while (j < ht->size)
 		{
 			if (ht->array[j + 1]) /* more to come */
 			{

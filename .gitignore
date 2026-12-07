@@ -11,3 +11,9 @@ vgcore*
 # Holberton files
 _putchar.c
 baseline_loop.c
+ai_memory_visualizer_valgrind_tracer/programs
+ai_memory_visualizer_valgrind_tracer/README.md
+ai_memory_visualizer_valgrind_tracer/analysis/.gitkeep
+
+# Emacs
+.ccls-cache

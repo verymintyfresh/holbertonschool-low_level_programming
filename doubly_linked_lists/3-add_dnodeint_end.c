@@ -1,5 +1,4 @@
 #include "lists.h"
-#include <stdio.h>
 
 /**
  * add_dnodeint_end - Adds a new node to the end of a dlistint_t
@@ -25,12 +24,8 @@ dlistint_t *add_dnodeint_end(dlistint_t **head, const int n)
 	current = *head;
 
 	while (current->next != NULL)
-	{
-		printf("Moving from %i to next node.\n", current->n);
 		current = current->next;
-	}
 
-	printf("Setting up new node (%i) pointing to (%i)\n", n, current->n);
 	new_node->n = n;
 	new_node->prev = current;
 	new_node->next = NULL;

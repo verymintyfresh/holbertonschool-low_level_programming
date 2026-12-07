@@ -1,0 +1,9 @@
+# README
+
+## What is this directory?
+This directory contains files for the Hash Tables project, as described below.
+
+| File | Description |
+| ---- | ----------- |
+| hash\_tables.h | Contains declarations of various functions for the project. |
+| 0-hash\_table\_create.c | Creates a new hash table. |

@@ -10,3 +10,4 @@ This directory contains files for the Doubly Linked Lists project, as described 
 | 1-dlistint\_len.c | Counts the number of elements in a `dlistint_t`. |
 | 2-add\_dnodeint.c | Adds a node to the start of a `dlistint_t`. |
 | 3-add\_dnodeint\_end.c | Adds a node to the end of a `dlistint_t`. |
+| 4-free\_dlistint.c | Frees all memory assigned to a `dlistint_t`. |

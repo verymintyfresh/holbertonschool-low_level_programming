@@ -14,3 +14,4 @@ This directory contains files for the Doubly Linked Lists project, as described 
 | 5-get\_dnodeint.c | Gets a specified index in a doubly linked list. |
 | 6-sum\_dlistint.c | Sums a `dlistint_t`. |
 | 7-insert\_dnodeint.c | Inserts a new node at a specified position in a linked list. |
+| 8-delete\_dnodeint.c | Removes a node at a specified position in a linked list. |

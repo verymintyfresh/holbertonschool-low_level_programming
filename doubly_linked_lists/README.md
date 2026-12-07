@@ -11,3 +11,4 @@ This directory contains files for the Doubly Linked Lists project, as described 
 | 2-add\_dnodeint.c | Adds a node to the start of a `dlistint_t`. |
 | 3-add\_dnodeint\_end.c | Adds a node to the end of a `dlistint_t`. |
 | 4-free\_dlistint.c | Frees all memory assigned to a `dlistint_t`. |
+| 5-get\_dnodeint.c | Gets a specified index in a doubly linked list. |

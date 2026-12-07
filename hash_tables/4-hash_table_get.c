@@ -9,7 +9,8 @@
 char *hash_table_get(const hash_table_t *ht, const char *key)
 {
 	unsigned long int index;
-	
+	hash_node_t *current;
+
 	if (!ht)
 		return (NULL);
 
@@ -18,7 +19,17 @@ char *hash_table_get(const hash_table_t *ht, const char *key)
 
 	index = key_index((unsigned char *)key, ht->size);
 	if (ht->array[index])
-		return (ht->array[index]->value);
+	{
+		current = ht->array[index];
+		while (strcmp(current->key, key))
+		{
+			if (current->next)
+				current = current->next;
+			else
+				return (NULL);
+		}
+		return (current->value);
+	}
 
 	return (NULL);
 }

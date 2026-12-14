@@ -14,6 +14,8 @@ baseline_loop.c
 ai_memory_visualizer_valgrind_tracer/programs
 ai_memory_visualizer_valgrind_tracer/README.md
 ai_memory_visualizer_valgrind_tracer/analysis/.gitkeep
+secure_data_handling/*.o
+Requiescat
 
 # Emacs
 .ccls-cache

@@ -8,6 +8,7 @@
 ssize_t read_textfile(const char *filename, size_t letters);
 int create_file(const char *filename, char *text_content);
 int append_text_to_file(const char *filename, char *text_content);
+void copy_file(int dest, const char *dest_name, int src, const char *src_name);
 
 size_t _strlen(const char *str);
 

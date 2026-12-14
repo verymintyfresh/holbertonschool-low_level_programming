@@ -12,18 +12,18 @@ ssize_t read_textfile(const char *filename, size_t letters)
 {
 	int file;
 	ssize_t bytes_printed;
-	char* buf;
+	char *buf;
 
 	if (!filename)
 		return (0);
-	
+
 	file = open(filename, O_RDONLY);
 
 	if (file == -1)
 		return (0);
 
 	buf = malloc(letters);
-	
+
 	bytes_printed = read(file, buf, letters);
 	if (bytes_printed == 0)
 		return (0);
@@ -32,5 +32,5 @@ ssize_t read_textfile(const char *filename, size_t letters)
 	close(file);
 
 	return (bytes_printed);
-	
+
 }

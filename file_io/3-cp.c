@@ -15,19 +15,22 @@ int main(int argc, char *argv[])
 
 	if (argc != 3)
 	{
-		dprintf(2, "Usage: cp file_from file_to\n");
+		dprintf(STDERR_FILENO,
+			"Usage: cp file_from file_to\n");
 		return (97);
 	}
 	from = open(argv[1], O_RDONLY);
 	if (from == -1)
 	{
-		dprintf(2, "Error: Can't read from file %s\n", argv[1]);
+		dprintf(STDERR_FILENO,
+			"Error: Can't read from file %s\n", argv[1]);
 		return (98);
 	}
 	to = open(argv[2], O_WRONLY | O_CREAT | O_TRUNC, 0664);
 	if (to == -1)
 	{
-		dprintf(2, "Error: Can't write to %s\n", argv[2]);
+		dprintf(STDERR_FILENO,
+			"Error: Can't write to %s\n", argv[2]);
 		return (99);
 	}
 
@@ -35,12 +38,14 @@ int main(int argc, char *argv[])
 
 	if (close(from) == -1)
 	{
-		dprintf(2, "Error: Can't close fd %d\n", from);
+		dprintf(STDERR_FILENO,
+			"Error: Can't close fd %d\n", from);
 		return (100);
 	}
 	if (close(to) == -1)
 	{
-		dprintf(2, "Error: Can't close fd %d\n", to);
+		dprintf(STDERR_FILENO,
+			"Error: Can't close fd %d\n", to);
 		return (100);
 	}
 
@@ -64,26 +69,30 @@ void copy_file(int dest, const char *dest_name, int src, const char *src_name)
 	bytes_read = read(src, buf, 1024);
 	if (bytes_read == -1)
 	{
-		dprintf(2, "Error: Can't read from file %s\n", src_name);
+		dprintf(STDERR_FILENO,
+			"Error: Can't read from file %s\n", src_name);
 		exit(98);
 	}
 	while (bytes_read == 1024)
 	{
 		if (write(dest, buf, 1024) == -1)
 		{
-			dprintf(2, "Error: Can't write to %s\n", dest_name);
+			dprintf(STDERR_FILENO,
+				"Error: Can't write to %s\n", dest_name);
 			exit(99);
 		}
 		bytes_read = read(src, buf, 1024);
 		if (bytes_read == -1)
 		{
-			dprintf(2, "Error: Can't read from file %s\n", src_name);
+			dprintf(STDERR_FILENO,
+				"Error: Can't read from file %s\n", src_name);
 			exit(98);
 		}
 	}
 	if (write(dest, buf, bytes_read) == -1)
 	{
-		dprintf(2, "Error: Can't write to %s\n", dest_name);
+		dprintf(STDERR_FILENO,
+			"Error: Can't write to %s\n", dest_name);
 		exit(99);
 	}
 }
